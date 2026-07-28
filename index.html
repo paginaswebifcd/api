@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Buscador de Pokémon</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, sans-serif;
+      background: #2c3e50;
+      color: #2c3e50;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+      margin: 0;
+    }
+
+    .app {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 32px;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 1.4rem;
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .buscador {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    input {
+      flex: 1;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    button {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 8px;
+      background: #e63946;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    button:hover {
+      background: #d62839;
+    }
+
+    #resultado {
+      min-height: 180px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    #resultado img {
+      width: 140px;
+      height: 140px;
+    }
+
+    #resultado h2 {
+      margin: 8px 0 4px;
+      text-transform: capitalize;
+    }
+
+    .tipo {
+      display: inline-block;
+      background: #457b9d;
+      color: white;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      margin: 2px;
+      text-transform: capitalize;
+    }
+
+    .mensaje {
+      color: #888;
+      font-size: 0.95rem;
+    }
+
+    .error {
+      color: #e63946;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="app">
+    <h1>🔍 Buscador de Pokémon</h1>
+
+    <div class="buscador">
+      <input type="text" id="nombreInput" placeholder="Ej: pikachu">
+      <button id="buscarBtn">Buscar</button>
+    </div>
+
+    <div id="resultado">
+      <p class="mensaje">Escribe un nombre y pulsa Buscar</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
